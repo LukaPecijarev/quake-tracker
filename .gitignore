@@ -1,0 +1,19 @@
+# Maven
+earthquake-tracker/target/
+earthquake-tracker/.mvn/
+earthquake-tracker/mvnw
+earthquake-tracker/mvnw.cmd
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# VS Code
+.vscode/
+
+# Videos (preголеми за GitHub)
+frontend/src/assets/
+
+# Environment
+*.env
+application-local.properties
