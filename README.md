@@ -1,7 +1,5 @@
 # QuakeTracker — Earthquake Tracker
 
-Interview Assignment 2026 – CODEIT
-
 ---
 
 ## Project Setup Instructions
