@@ -36,7 +36,9 @@ spring.datasource.url=jdbc:postgresql://localhost:5432/earthquake_db
 spring.datasource.username=postgres
 spring.datasource.password=postgres
 ```
-
+Note: The default configuration uses PostgreSQL on port 5432 
+with password 'postgres'. If your setup differs, update 
+application.properties accordingly.
 The default PostgreSQL port is 5432. If you have multiple versions of PostgreSQL installed
 
 The database table is created automatically when the backend starts for the first time — no manual SQL scripts needed.
